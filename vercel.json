@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "functions": {
+    "api/select-letter.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/select-letter",
+      "dest": "/api/select-letter.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
